@@ -1,4 +1,4 @@
-# yuva-intern-internship-datscience
+# yuva-intern-internship-datascience
 DATA SCIENCE INTERNSHIP FROM YUVA INTERN
 # 🍷 Red Wine Quality — Exploratory Data Analysis
 
